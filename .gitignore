@@ -1,0 +1,9 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# power bi local cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
